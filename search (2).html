@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Tra cứu điểm</title>
+<style>
+body{font-family:sans-serif;background:#f2f2f2;text-align:center;padding-top:100px;}
+input{padding:10px;width:250px;border-radius:8px;border:1px solid #ccc;}
+button{padding:10px 20px;background:red;color:white;border:none;border-radius:8px;margin-left:10px;}
+</style>
+</head>
+<body>
+<h2>Tra cứu điểm TSA</h2>
+<input id="sbd" placeholder="Nhập số báo danh">
+<button onclick="search()">Xem kết quả</button>
+<script>
+function search(){
+    let sbd = document.getElementById("sbd").value;
+    if(sbd===""){
+        alert("Vui lòng nhập SBD");
+        return;
+    }
+    window.location.href="result.html";
+}
+</script>
+</body>
+</html>
